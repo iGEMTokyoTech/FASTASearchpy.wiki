@@ -1,0 +1,6 @@
+- Promoter
+- RBS
+- CDS
+- Intron
+- NLS
+- IRES
