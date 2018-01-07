@@ -1,0 +1,3 @@
+- Promoter
+- RBS: SD Sequence
+- CDS
